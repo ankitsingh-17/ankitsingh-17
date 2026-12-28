@@ -30,5 +30,5 @@ I'm interested in Data Analysis, Data Science and Machine Learning. Currently le
 
 ## 📫 Connect With Me
 
-- [GitHub](https://github.com/ankitsingh-17)
+- [GitHub]([https://github.com/ankitsingh-17](https://www.linkedin.com/in/ankit-singh-2a600944b/))
 - [LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/ankit-singh-2a600944b/))
