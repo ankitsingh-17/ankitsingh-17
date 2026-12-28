@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Ankit Singh 👋
 
-<!--
-**ankitsingh-17/ankitsingh-17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Graduate | Aspiring Data Scientist
 
-Here are some ideas to get you started:
+I'm interested in Data Analysis, Data Science and Machine Learning. Currently learning Python, SQL and Data Science concepts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- **Programming:** Python, SQL
+- **Libraries:** NumPy, Pandas, Matplotlib
+- **Data Analysis:** Microsoft Excel, Power BI
+- **Mathematics & Statistics:** Basic Statistics
+
+## 📂 My Projects
+
+| Project | Technology |
+|---|---|
+| [IPL Data Analysis](https://github.com/ankitsingh-17/IPL-Data-Analysis-Excel) | Excel |
+| [HR Attrition Analysis](https://github.com/ankitsingh-17/HR-Attrition-Project) | Excel |
+| [Job Analysis Dashboard](https://github.com/ankitsingh-17/Job-Analysis-PowerBI) | Power BI |
+| [E-commerce Dashboard](https://github.com/ankitsingh-17/Ecommerce-Dashboard-PowerBI) | Power BI |
+| [Tic Tac Toe](https://github.com/ankitsingh-17/Tic_Tac_Toe) | Python, NumPy, Streamlit |
+| [Library Management System](https://github.com/ankitsingh-17/Library_Management_System) | Python, OOP, JSON |
+
+## 🎯 Currently Learning
+
+- Data Science
+- Machine Learning
+- Data Analysis
+
+## 📫 Connect With Me
+
+- [GitHub](https://github.com/ankitsingh-17)
+- [LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/ankit-singh-2a600944b/))
