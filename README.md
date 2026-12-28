@@ -1,6 +1,7 @@
+
 # Hi, I'm Ankit Singh 👋
 
-🎓 BCA Graduate | Aspiring Data Scientist
+🎓 BCA Graduate | Aspiring Data Analyst
 
 I'm interested in Data Analysis, Data Science and Machine Learning. Currently learning Python, SQL and Data Science concepts.
 
@@ -30,5 +31,5 @@ I'm interested in Data Analysis, Data Science and Machine Learning. Currently le
 
 ## 📫 Connect With Me
 
-- [GitHub]([https://github.com/ankitsingh-17](https://www.linkedin.com/in/ankit-singh-2a600944b/))
-- [LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/ankit-singh-2a600944b/))
+- **GitHub:** [Ankit Singh](https://github.com/ankitsingh-17)
+- **LinkedIn:** [Ankit Singh](https://www.linkedin.com/in/ankit-singh-2a600944b/)
